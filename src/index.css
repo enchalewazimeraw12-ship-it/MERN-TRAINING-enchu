@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* --- 1. GLOBAL SETTINGS --- */
+@theme {
+  /* You can add custom brand colors here */
+  --color-brand-blue: #082397;
+  --color-brand-light: #f0f4ff;
+  
+  /* Setting a default modern font stack */
+  --font-sans: "Inter", "system-ui", "sans-serif";
+}
+
+/* --- 2. BASE STYLES --- */
+@layer base {
+  html {
+    /* Smooth scrolling for anchor links */
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    /* Apply a clean slate color to the background of all pages */
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+/* --- 3. CUSTOM UTILITIES (Optional) --- */
+@layer utilities {
+  .glass-effect {
+    /* A reusable class for that "Frosted Glass" look */
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-sm;
+  }
+}
